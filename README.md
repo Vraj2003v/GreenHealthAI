@@ -59,7 +59,3 @@ GOOGLE_AI_API_KEY=your_google_ai_api_key
 ```bash
 npm run dev:safe
 ```
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
