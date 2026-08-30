@@ -33,7 +33,7 @@ A comprehensive plant care application that helps users identify plants, detect 
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Aayush1259/GreenHealth-Plant-Care-System.git
+https://github.com/Vraj2003v/GreenHealthAI.git
 cd GreenHealth-Plant-Care-System
 ```
 
